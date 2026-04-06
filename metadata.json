@@ -1,0 +1,5 @@
+{
+  "name": "CareerBoost AI",
+  "description": "AI-powered career development platform for resume analysis, job matching, and interview practice.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
